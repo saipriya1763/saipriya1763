@@ -22,7 +22,7 @@
 | **[enterprise-gtm-cms](https://github.com/saipriya1763/enterprise-gtm-cms)** | Python, Neon PostgreSQL, Render | Deployed content operations CMS with SQLite-to-PostgreSQL compatibility and Workfront/SharePoint/AEM workflow mapping |
 | **[retail-sales-etl-pipeline](https://github.com/saipriya1763/retail-sales-etl-pipeline)** | Python, PySpark, pytest | Multi-layer Bronze/Silver/Quarantine/Gold star-schema ETL with batch retry recovery |
 | **[content-qa-sanitizer](https://github.com/saipriya1763/content-qa-sanitizer)** | Python, Flask, HTML/CSS/JS | Content QA review and sanitization workflow with automated test coverage |
-| **[portfolio](https://github.com/saipriya1763/portfolio)** | HTML5, CSS3, ES6+ JS | Zero-dependency dark-mode developer portfolio |
+| **[aws-docker-infra-monitor](https://github.com/saipriya1763/aws-docker-infra-monitor)** | AWS, Docker, Python | Containerized cloud infrastructure monitoring and service health setup |
 
 ---
 
@@ -54,3 +54,4 @@
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=saipriya1763&show_icons=true&bg_color=0a0f1c&title_color=22d3ee&text_color=e2e8f0&icon_color=a78bfa&border_color=1e293b" alt="GitHub Stats" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=saipriya1763&layout=compact&bg_color=0a0f1c&title_color=22d3ee&text_color=e2e8f0&border_color=1e293b" alt="Top Languages" />
 </div>
+
