@@ -6,6 +6,7 @@
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-0a0f1c?style=for-the-badge&logo=vercel&logoColor=22d3ee)](https://saipriya1763.github.io/portfolio/)
 [![GitHub](https://img.shields.io/badge/GitHub-saipriya1763-0a0f1c?style=for-the-badge&logo=github&logoColor=a78bfa)](https://github.com/saipriya1763)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-saipriya26-0a0f1c?style=for-the-badge&logo=linkedin&logoColor=22d3ee)](https://www.linkedin.com/in/saipriya26)
 
 *Building production-minded AI/RAG pipelines, idempotent FastAPI backends, data ETL systems, and full-stack web apps from Hyderabad, India.*
 
@@ -54,4 +55,5 @@
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=saipriya1763&show_icons=true&bg_color=0a0f1c&title_color=22d3ee&text_color=e2e8f0&icon_color=a78bfa&border_color=1e293b" alt="GitHub Stats" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=saipriya1763&layout=compact&bg_color=0a0f1c&title_color=22d3ee&text_color=e2e8f0&border_color=1e293b" alt="Top Languages" />
 </div>
+
 
